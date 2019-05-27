@@ -1,0 +1,3 @@
+* Knight
+* Archer
+* Mage
