@@ -3,6 +3,7 @@
    * [[Main Party]]
    * [[Kingdom]]
    * [[The Guild]]
+ * [[Story]]
  * [[Levels]]
  * [[Mechanics]]
    * [[Equipment]]
